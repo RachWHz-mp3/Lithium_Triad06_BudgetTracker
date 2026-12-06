@@ -62,32 +62,12 @@ class Cat(Pet):
   def feed(self):
     return(f"{self.__name} is eating tuna.") 
 
-# ID Class
-class ID:
-  def __init__(self, name):
-    self.__name = name
-
-  def display_details(self):
-    return(f"\n===PETCARE ID===\nName: {self.__name}")
-  
-  # Getter
-  @property
-  def name(self):
-    return self.__name 
-
-  # Setter
-  @name.setter
-  def name(self, new_name):
-    self.__name = new_name
-
-
 # Owner Class
 class Owner:
-  def __init__(self, name, budget, ID):
+  def __init__(self, name, budget):
     self.pets = []
     self.__name = name
     self.__budget = budget
-    self.__ID = ID 
 
   def check_price(self, pet):
     return(f"{pet.name} is P{pet.price}")
@@ -105,10 +85,6 @@ class Owner:
   def budget(self):
     return self.__budget
   
-  @property 
-  def ID(self):
-    return self.__ID
-  
   # Setters
   @name.setter
   def name(self, new_name):
@@ -118,10 +94,6 @@ class Owner:
   def budget(self, new_budget):
     self.__budget = new_budget
 
-  @ID.setter
-  def ID(self, new_ID):
-    self.__ID = new_ID
-
 # Pet Inventory 
 Cat1 = Cat("Benedict", "Egyptian Mau", 5000)
 Cat2 = Cat("Edward", "Calico", 1500)
@@ -130,13 +102,73 @@ Dog1 = Dog("Jess", "Siberian Husky", 30000)
 Dog2 = Dog("Nino", "Belgian Malinois", 30000)
 Dog3 = Dog("Miguel", "Pomeranian",10000)
 
+Pet_Inventory = [Cat1, Cat2, Cat3, Dog1, Dog2, Dog3]
+
 # Main Interface
 '''
 1) Sign in 
-2) ID creation
-3) Certificate
-4) Browse pets
+2) Certificate
+3) Browse pets
+4) Exit
 '''
 
 def Main():
- pass 
+  while True: 
+      
+      print("=======PETCARE=======\n")
+      print("1. Sign in")
+      print("2. Print Adoption Certificate")
+      print("3. Browse pets")
+      print("4. Exit\n")
+
+      choice = str(input("Please make a selection: "))
+
+      if choice == "1":
+        print("\nPlease follow the steps to set up your account.")
+        name = str(input("What's your name?\n:: "))
+
+        while True:
+          try: 
+            budget = int(input("\nPlease input your budget for this experience.\n:: "))
+
+            if 0 <= budget < 1500: 
+              print("You are unable to afford the pets in our shop. Please return when you have at least P1500.\n")
+              continue 
+
+            elif budget >= 1500:
+              User = Owner(name, budget)
+              print("\n________________________________________")
+              print(f"Welcome, {User.name}!\nBudget Remaining: P{User.budget}")
+              print("________________________________________\n")
+              break
+
+            else:
+              print("Invalid input. Please try again.")
+              continue
+
+          except ValueError: 
+            print("Please input a valid datatype.")
+            continue
+
+      elif choice == "2":
+        print("")
+        # Print all pets in User.pets; if none, print "You have no adopted pets"
+        pass 
+
+      elif choice == "3":
+        i = 1
+        print("\n=====PET INVENTORY=====")
+        print("NAME — SPECIES — PRICE\n")
+        for Pets in Pet_Inventory:
+          print(f"{i}. {Pets.name} - {Pets.species} - {Pets.price}")
+          i += 1
+
+      elif choice == "4":
+        print("Thank you for choosing PETCARE! See you soon!")
+
+Main()
+
+        
+    
+
+
