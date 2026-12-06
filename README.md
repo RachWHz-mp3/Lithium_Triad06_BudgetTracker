@@ -1,4 +1,4 @@
- "Happy Furry Pet Sanctuary! 🏠⭐
+# Happy Furry Pet Sanctuary! 🏠⭐
 ## A home where you find the perfect furry friend 🐕
 ### By: Lithium Triad 6: Go, Margarico, Plotea
 
