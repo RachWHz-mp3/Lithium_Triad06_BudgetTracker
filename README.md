@@ -4,7 +4,7 @@
 
 # 🎯: Description 
 In this program, you get the chance of adopting a furry friend from the H.F.P Sanctuary! 💝
-To adopt a pet, you may choose from the list of pets we have on the website. 
+Choose between our variety of cute and lovable cats and dogs waiting for your love and comfort 😿
 
 # 🎯: Instructions
 1) Log-in using the official website
@@ -14,3 +14,13 @@ To adopt a pet, you may choose from the list of pets we have on the website.
 4) Take note of the details given to you about your furry friend and when to pick them up at the center
 
  ### Congratulations! You got yourself a new friend for life!👩‍❤️‍💋‍👩
+
+
+ _______________________________________________________________________________________________
+
+## Contributors: Frankcheska Lorraine J. Plotea
+
+## 📜 License:
+Copyright © 2026 Lithium Triad 6.
+All rights reserved.
+This project was developed for educational purposes.
